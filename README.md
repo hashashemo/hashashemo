@@ -31,3 +31,7 @@ I'm Hashem, a full-stack developer and a graduate of Palestine Technical Univers
 ## 📫 Contact
 
 [hashemqays2004@gmail.com](mailto:hashemqays2004@gmail.com) · [GitHub](https://github.com/hashashemo)
+
+<p align="center">
+  <img src="./quote.svg" alt="&quot;Keep moving forward. Even if you die. Even after you die.&quot; Eren Yeager, Attack on Titan" width="100%">
+</p>
